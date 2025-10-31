@@ -1,0 +1,25 @@
+P001,AI Chatbot,AI,NLP-powered conversational agent
+P002,Facial Recognition System,AI,Real-time face detection and identification
+P003,E-Commerce Platform,Web,Full-stack online shopping system
+P004,Intrusion Detection System,Cybersecurity,ML-based network anomaly detection
+P005,Cloud Resource Dashboard,Cloud,Monitor AWS/GCP resources in real-time
+P006,Blockchain Voting System,Blockchain,Secure decentralized election platform
+P007,Smart Traffic Management,IoT,IoT sensors + AI for traffic optimization
+P008,Predictive Healthcare App,Data Science,ML model for disease prediction
+P009,AR Campus Navigator,AI,Augmented reality mobile app for campus
+P010,Sentiment Analysis Tool,ML,Analyze social media sentiment
+P011,Stock Price Predictor,Data Science,LSTM-based stock forecasting
+P012,Virtual Chemistry Lab,Web,Interactive simulation for experiments
+P013,Secure File Encryption System,Cybersecurity,End-to-end encrypted file storage
+P014,Drone Navigation System,IoT,Autonomous drone path planning
+P015,Voice Assistant for Campus,AI,Voice-controlled campus info system
+P016,Personalized Recommendation Engine,ML,Netflix-like recommendation system
+P017,Malware Behavior Analyzer,Cybersecurity,Dynamic malware analysis tool
+P018,Smart Parking System,IoT,Real-time parking slot detection
+P019,Online Examination Portal,Web,Secure exam with anti-cheating
+P020,Crop Yield Prediction,Data Science,Satellite + weather data analysis
+P021,Fake News Detector,ML,Classify news as real or fake
+P022,Music Recommendation System,ML,Spotify-like music suggester
+P023,Sign Language Translator,AI,Real-time gesture to text/speech
+P024,Autonomous Campus Robot,IoT,Robot for delivery and guidance
+P025,Student Performance Analyzer,Data Science,Predict dropout using CGPA + attendance

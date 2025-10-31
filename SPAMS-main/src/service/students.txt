@@ -1,0 +1,70 @@
+CSE001,Alice Johnson,8.7,AI
+CSE002,Bob Smith,9.1,Web
+CSE003,Charlie Brown,7.8,ML
+CSE004,Diana Prince,8.9,Cybersecurity
+CSE005,Evan Davis,8.2,Cloud
+CSE006,Frank Miller,9.3,AI
+CSE007,Grace Lee,7.5,Web
+CSE008,Henry Wilson,8.6,Blockchain
+CSE009,Ivy Chen,9.0,Data Science
+CSE010,Jack Taylor,7.9,IoT
+CSE011,Karen White,8.4,AI
+CSE012,Liam Harris,8.8,ML
+CSE013,Mia Clark,7.7,Web
+CSE014,Noah Lewis,9.2,Cybersecurity
+CSE015,Olivia Walker,8.1,Cloud
+CSE016,Paul Hall,8.5,AI
+CSE017,Quinn Young,7.6,Web
+CSE018,Ryan King,9.0,ML
+CSE019,Sophia Wright,8.3,Blockchain
+CSE020,Tom Baker,7.8,Data Science
+CSE021,Uma Patel,8.9,IoT
+CSE022,Victor Gomez,8.0,AI
+CSE023,Wendy Nguyen,7.9,Web
+CSE024,Xavier Torres,9.1,ML
+CSE025,Yara Kim,8.7,Cybersecurity
+CSE026,Zoe Adams,8.2,Cloud
+CSE027,Aaron Hill,7.5,AI
+CSE028,Bella Scott,8.6,Web
+CSE029,Caleb Green,9.0,Blockchain
+CSE030,Delia Reed,8.1,Data Science
+CSE031,Eric Cook,7.7,IoT
+CSE032,Fiona Bell,8.8,AI
+CSE033,George Ross,8.4,ML
+CSE034,Hannah Ward,7.9,Web
+CSE035,Ian Brooks,9.3,Cybersecurity
+CSE036,Jane Fox,8.0,Cloud
+CSE037,Kyle Gray,8.5,AI
+CSE038,Lily Long,7.6,Web
+CSE039,Mason Cole,9.1,ML
+CSE040,Nora Diaz,8.7,Blockchain
+CSE041,Owen Price,8.2,Data Science
+CSE042,Priya Shah,7.8,IoT
+CSE043,Quinn Rao,8.9,AI
+CSE044,Rohan Mehta,8.1,Web
+CSE045,Sara Khan,9.0,ML
+CSE046,Tara Singh,8.3,Cybersecurity
+CSE047,Uday Verma,7.9,Cloud
+CSE048,Vera Jain,8.6,AI
+CSE049,Will Liu,8.0,Web
+CSE050,Xena Wu,9.2,Blockchain
+CSE051,Yusuf Ali,8.4,Data Science
+CSE052,Zara Ahmed,7.7,IoT
+CSE053,Arjun Das,8.8,AI
+CSE054,Bindu Roy,8.1,ML
+CSE055,Chetan Bose,9.0,Web
+CSE056,Devi Nair,8.5,Cybersecurity
+CSE057,Esha Gupta,7.6,Cloud
+CSE058,Falguni Sen,8.9,AI
+CSE059,Ganesh Rao,8.2,Web
+CSE060,Hema Iyer,9.1,ML
+CSE061,Indra Kumar,8.0,Blockchain
+CSE062,Jai Prakash,7.8,Data Science
+CSE063,Kavya Menon,8.7,IoT
+CSE064,Lakshmi Devi,8.3,AI
+CSE065,Manish Yadav,9.0,Web
+CSE066,Neha Sharma,8.1,ML
+CSE067,Omkar Joshi,8.6,Cybersecurity
+CSE068,Pooja Reddy,7.9,Cloud
+CSE069,Rahul Desai,8.8,AI
+CSE070,Shreya Patel,8.4,Web

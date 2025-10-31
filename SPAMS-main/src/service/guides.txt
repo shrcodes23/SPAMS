@@ -1,0 +1,15 @@
+G01,Dr. A. Sharma,CSE
+G02,Prof. R. Kumar,CSE
+G03,Dr. S. Verma,CSE
+G04,Prof. P. Singh,CSE
+G05,Dr. M. Gupta,CSE
+G06,Dr. K. Jain,CSE
+G07,Prof. N. Reddy,CSE
+G08,Dr. V. Mehta,CSE
+G09,Prof. L. Yadav,CSE
+G10,Dr. T. Rao,CSE
+G11,Dr. H. Patel,CSE
+G12,Prof. B. Mishra,CSE
+G13,Dr. C. Desai,CSE
+G14,Prof. D. Nair,CSE
+G15,Dr. E. Joshi,CSE
